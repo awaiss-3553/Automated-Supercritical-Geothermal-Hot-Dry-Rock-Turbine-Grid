@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1797774105 source:c:\users\user\downloads\automated-supercritical-geothermal-hot-dry-rock-turbine-grid\main.cpp
+	<iostream>
+	<string>
+	<iomanip>
+	<exception>
+
